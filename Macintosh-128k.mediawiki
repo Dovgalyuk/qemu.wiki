@@ -13,8 +13,13 @@ http://tkc8800.com/page/Mini-vMac-downloads
 
 http://www.youtube.com/watch?v=cjICiiyMklI
 
-Описание процессора:
+Описание процессора 68000:
 http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
+Контроллер 6502:
+http://archive.6502.org/datasheets/mos_6522.pdf
+
+Описание внутреннего устройства:
+https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Задачи:
 # Создать процессор 68000

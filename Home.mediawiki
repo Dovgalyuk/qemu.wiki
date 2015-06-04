@@ -1,0 +1,3 @@
+Welcome to the qemu wiki!
+
+[[Macintosh-128k]]

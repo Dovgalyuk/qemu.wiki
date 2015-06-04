@@ -11,6 +11,8 @@ http://www.kiramek.com/21test95/EarlyMacSchematics.pdf
 
 http://tkc8800.com/page/Mini-vMac-downloads
 
+http://www.youtube.com/watch?v=cjICiiyMklI
+
 Задачи:
 # Создать процессор 68000
 # Создать шаблон платформы (ROM, RAM, CPU)

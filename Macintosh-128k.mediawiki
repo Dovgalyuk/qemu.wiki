@@ -16,6 +16,9 @@ http://www.youtube.com/watch?v=cjICiiyMklI
 Описание процессора 68000:
 http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
 
+Описание различий между Coldfire и 680x0
+http://microapl.com/Porting/ColdFire/cf_68k_diffs.html
+
 Контроллер 6502:
 http://archive.6502.org/datasheets/mos_6522.pdf
 

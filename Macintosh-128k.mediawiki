@@ -25,7 +25,8 @@ http://archive.6502.org/datasheets/mos_6522.pdf
 Описание внутреннего устройства:
 https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
-Задачи:
+== Задачи ==
+
 # Создать процессор 68000
 # Создать шаблон платформы (ROM, RAM, CPU)
 # Научиться создавать ROM и запускать его

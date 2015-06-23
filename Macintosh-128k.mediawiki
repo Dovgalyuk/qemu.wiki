@@ -78,6 +78,10 @@ python.exe положить в MinGW/bin/
  make
  make install
 
+== Запуск эмулятора ==
+
+ qemu-system-m68k.exe -M mac128k -kernel Macintosh-128k.ROM
+
 == Карта памяти Macintosh ==
 
 * RAM ($000000 - $07FFFF) is divided up into a series of different functional areas:

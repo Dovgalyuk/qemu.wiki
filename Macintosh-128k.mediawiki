@@ -72,6 +72,11 @@ http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
 Python 2.7.5: http://www.python.org/download/releases/2.7.5/
 python.exe положить в MinGW/bin/
 
+Сборка эмулятора:
+
+ ./configure --prefix=c:/qemu-mac --target-list=m68k-softmmu --enable-sdl --disable-kvm --disable-strip --disable-gtk
+ make
+ make install
 
 == Карта памяти Macintosh ==
 

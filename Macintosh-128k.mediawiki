@@ -43,6 +43,10 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 # Реализовать звуковой чип
 # Подключить последовательные порты Z8530
 
+== Сборка эмулятора ==
+
+
+
 == Карта памяти Macintosh ==
 
 * RAM ($000000 - $07FFFF) is divided up into a series of different functional areas:

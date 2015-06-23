@@ -51,6 +51,26 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 == Сборка эмулятора ==
 
+Сначала нужно установить MinGW и msys.
+
+Затем установить библиотеки:
+
+GLIB:
+GTK+ Bundle
+http://ftp.gnome.org/pub/gnome/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.8-20111122_win32.zip нужен для pkg-config
+
+ZLIB:
+mingw-get install libz
+
+SDL:
+http://www.libsdl.org/release/SDL-devel-1.2.15-mingw32.tar.gz
+
+Взять bin, lib, include. В файле /bin/sdl-config исправить строку prefix:
+
+ prefix=/mingw
+
+Python 2.7.5: http://www.python.org/download/releases/2.7.5/
+python.exe положить в MinGW/bin/
 
 
 == Карта памяти Macintosh ==

@@ -27,6 +27,8 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Листинг ПЗУ более позднего Mac IIsi: https://mac68k.info/repo/rom_disasm/IIsi/listing
 
+Адреса глобальных переменных и регистров периферии: http://lisa.sunder.net/Mac_128K_ROM_Globals_Index_compiled_by_Chuck_Lukaszewski.pdf
+
 == Задачи ==
 
 === Создать процессор 68000 ===

@@ -84,6 +84,10 @@ python.exe положить в MinGW/bin/
 
  qemu-system-m68k.exe -M mac128k -kernel Macintosh-128k.ROM
 
+Чтобы посмотреть что делает эмулятор, можно добавить ключи командной строки -d in_asm,exec -D log.log
+
+Тогда в лог-файле сохранится последовательность транслируемых и выполняемых блоков.
+
 == Карта памяти Macintosh ==
 
 * RAM ($000000 - $07FFFF) is divided up into a series of different functional areas:

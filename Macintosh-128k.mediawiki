@@ -25,6 +25,8 @@ http://archive.6502.org/datasheets/mos_6522.pdf
 Описание внутреннего устройства:
 https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
+Листинг ПЗУ более позднего Mac IIsi: https://mac68k.info/repo/rom_disasm/IIsi/listing
+
 == Задачи ==
 
 === Создать процессор 68000 ===

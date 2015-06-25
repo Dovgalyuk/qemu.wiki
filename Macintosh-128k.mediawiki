@@ -39,6 +39,8 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 Описание процессора 68000:
 http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
 
+Ассемблер и IDE: http://www.easy68k.com/
+
 === Создать шаблон платформы (ROM, RAM, CPU) ===
 
 === Остальное ===

@@ -102,6 +102,7 @@ python.exe положить в MinGW/bin/
 ** Main sound buffer, 740 bytes
 ** 28 bytes undocumented, MemTop points to the end of RAM, +1
 * ROM ($400000 - $41FFFF)
+** initial PC - $400004
 * sccRBase - SCC read operations - $9FFFF8
 * sccWBase - SCC write operations - $BFFFF9
 * IWM (dBase) $DFE1FF

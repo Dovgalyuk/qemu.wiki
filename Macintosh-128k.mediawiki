@@ -13,9 +13,6 @@ http://tkc8800.com/page/Mini-vMac-downloads
 
 http://www.youtube.com/watch?v=cjICiiyMklI
 
-Описание процессора 68000:
-http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
-
 Описание различий между Coldfire и 680x0
 http://microapl.com/Porting/ColdFire/cf_68k_diffs.html
 
@@ -35,9 +32,12 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 == Задачи ==
 
-=== Создать процессор 68000 ===
+=== Изучение ассемблера ===
 
-Можно портировать патч https://lists.gnu.org/archive/html/qemu-devel/2015-06/msg05530.html
+Учебник: http://mrjester.hapisan.com/04_MC68/
+
+Описание процессора 68000:
+http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
 
 === Создать шаблон платформы (ROM, RAM, CPU) ===
 

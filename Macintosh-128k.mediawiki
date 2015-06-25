@@ -31,6 +31,8 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Описание дискового интерфейса: http://www.brutaldeluxe.fr/documentation/iwm/InsideMac_DiskRegisterInformation.pdf
 
+Книга Inside Macintosh. В 3 томе есть описание периферии: http://www.weihenstephan.org/~michaste/pagetable/mac/Inside_Macintosh.pdf
+
 == Задачи ==
 
 === Создать процессор 68000 ===

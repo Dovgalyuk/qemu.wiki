@@ -41,6 +41,8 @@ http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
 
 Ассемблер и IDE: http://www.easy68k.com/
 
+После ассемблирования нужно сконвертировать файл *.S68 в двоичный формат с помощью EASyBIN.exe из того же пакета.
+
 === Создать шаблон платформы (ROM, RAM, CPU) ===
 
 === Остальное ===

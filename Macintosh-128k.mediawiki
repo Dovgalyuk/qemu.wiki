@@ -43,6 +43,21 @@ http://www.freescale.com/files/archives/doc/ref_manual/M68000PRM.pdf
 
 После ассемблирования нужно сконвертировать файл *.S68 в двоичный формат с помощью EASyBIN.exe из того же пакета.
 
+Пример исходного текста для ROM-файла:
+
+     ORG    $400000
+ * Control sum?
+     DC.L    0
+ * Address of the first instruction
+     DC.L    START
+ START:                  ; first instruction of program
+ * Put program code here
+     add.l  #1, d0
+     bra START
+    END    START        ; last line of source
+
+Программа выполняет бесконечный цикл, в котором увеличивается регистр d0
+
 === Создать шаблон платформы (ROM, RAM, CPU) ===
 
 === Остальное ===
@@ -97,6 +112,8 @@ python.exe положить в MinGW/bin/
 Чтобы посмотреть что делает эмулятор, можно добавить ключи командной строки -d in_asm,exec -D log.log
 
 Тогда в лог-файле сохранится последовательность транслируемых и выполняемых блоков.
+
+Для вывода состояния регистров нужно к опции -d добавить еще cpu: -d in_asm,exec,cpu
 
 == Карта памяти Macintosh ==
 

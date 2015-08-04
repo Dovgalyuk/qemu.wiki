@@ -30,6 +30,8 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Книга Inside Macintosh. В 3 томе есть описание периферии: http://www.weihenstephan.org/~michaste/pagetable/mac/Inside_Macintosh.pdf
 
+Описание процессора 68000: http://cache.freescale.com/files/32bit/doc/ref_manual/MC68000UM.pdf
+
 == Задачи ==
 
 === Остальное ===

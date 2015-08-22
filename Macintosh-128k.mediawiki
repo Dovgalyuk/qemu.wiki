@@ -32,6 +32,10 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Описание процессора 68000: http://cache.freescale.com/files/32bit/doc/ref_manual/MC68000UM.pdf
 
+Обзор устройства Macintosh: http://www.mac.linux-m68k.org/devel/macalmanac.php
+
+Описание IWM: http://www.mac.linux-m68k.org/devel/iwm.php
+
 == Задачи ==
 
 === Остальное ===

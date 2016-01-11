@@ -36,6 +36,8 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Описание IWM: http://www.mac.linux-m68k.org/devel/iwm.php
 
+Описание дисковой подсистемы Apple II: http://fd.fabiensanglard.net/prince_of_persia/Beneath%20Apple%20DOS.pdf
+
 == Задачи ==
 
 === Остальное ===

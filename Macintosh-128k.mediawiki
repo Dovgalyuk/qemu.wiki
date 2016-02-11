@@ -38,6 +38,8 @@ https://archive.org/details/Mac_Hardware_Info_Mac_128K
 
 Описание дисковой подсистемы Apple II: http://fd.fabiensanglard.net/prince_of_persia/Beneath%20Apple%20DOS.pdf
 
+Описание дисковой подсистемы Macintosh: http://www.mactech.com/articles/mactech/Vol.01/01.05/Disks/index.html
+
 == Задачи ==
 
 === Остальное ===

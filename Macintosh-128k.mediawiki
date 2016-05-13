@@ -130,6 +130,8 @@ python.exe положить в MinGW/bin/
 
 == Декодирование адресов периферии ==
 
+Карта памяти в прототипе Macintosh: http://bitsavers.informatik.uni-stuttgart.de/pdf/apple/mac/prototypes/1983_Twiggy/Macintosh_Hardware_Memory_Map_19830413.pdf
+
 Обращение к периферийному устройству определяется по 4 старшим битам адреса (20-23) и биту overlay от VIA.
 
 TODO: как декодируется адрес видеопамяти?
